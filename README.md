@@ -11,6 +11,15 @@ npm install
 npm run dev
 ```
 
+## Testes
+
+Para executar o teste automatizado:
+
+```bash
+npm test
+```
+
+
 ## Funcionalidades
 
 - Busca de usuário preservada na URL (`?usuario=...`)
